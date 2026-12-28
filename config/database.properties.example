@@ -1,0 +1,5 @@
+# Copy this file to config/database.properties and put your own values in it.
+# config/database.properties is ignored by Git, so passwords are never shared.
+db.url=jdbc:mysql://localhost:3306/supergest
+db.user=supergest_app
+db.password=CHANGE_ME

@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Real credentials stay on each computer. Only the example file is shared.
+config/database.properties
+config/test-database.properties
